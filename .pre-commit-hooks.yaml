@@ -1,0 +1,23 @@
+- id: trailing-whitespace
+  name: Trim trailing whitespace
+  language: script
+  entry: trailing-whitespace.cmd
+  types: [text]
+
+- id: end-of-file-fixer
+  name: Fix end of file
+  language: script
+  entry: end-of-file-fixer.cmd
+  types: [text]
+
+- id: check-merge-conflict
+  name: Check for merge conflict markers
+  language: script
+  entry: check-merge-conflict.cmd
+  types: [text]
+
+- id: mixed-line-ending
+  name: Mixed line ending (warn only)
+  language: script
+  entry: mixed-line-ending.cmd
+  types: [text]
